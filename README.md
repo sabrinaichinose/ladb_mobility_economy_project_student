@@ -1,4 +1,3 @@
-# ladb_mobility_economy_project_studen
 # Mobilidade urbana e produtividade econômica na América Latina (2024)
 
 ## Do que se trata este projeto?
@@ -17,7 +16,7 @@ O cenário é o de uma analista do *Latin American Development Bank*, que precis
 
 | Arquivo | Descrição |
 |---|---|
-| `ladb_mobility_economy_project.ipynb` | Notebook com todo o processo: limpeza, união das bases, gráficos (boxplot, histograma e barras com eixo secundário) e resumo executivo |
+| `ladb_mobility_economy_project_student_(4).ipynb` | Notebook com todo o processo: limpeza, união das bases, gráficos (boxplot, histograma e barras com eixo secundário) e resumo executivo |
 | `ladb_mobility_economy_2024_clean.csv` | Dataset final limpo, com uma linha por cidade (15 linhas, 14 colunas) |
 | `README.md` | Este arquivo |
 
@@ -25,13 +24,13 @@ O cenário é o de uma analista do *Latin American Development Bank*, que precis
 
 Clique no botão abaixo:
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sabrinaichinose/ladb_mobility_economy_project_student/blob/main/ladb_mobility_economy_project.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sabrinaichinose/ladb_mobility_economy_project_student/blob/main/ladb_mobility_economy_project_student_%284%29.ipynb)
 
 Também é possível abrir pelo Colab em **Arquivo → Abrir notebook → GitHub**, colando a URL do repositório.
 
 ## Como reproduzir a análise?
 
-1. Abra `ladb_mobility_economy_project.ipynb` (Colab ou Jupyter).
+1. Abra `ladb_mobility_economy_project_student_(4).ipynb` (Colab ou Jupyter).
 2. Disponibilize os dois arquivos originais do curso, `tomtom_traffic.csv` e `oecd_city_economy.csv`. **O notebook não baixa os dados**: ele os lê de `/datasets/`, caminho do ambiente do curso. No Colab, faça upload dos arquivos no painel lateral e ajuste os caminhos na célula "Carregar arquivos".
 3. Execute as células em ordem (**Ambiente de execução → Executar tudo**). As etapas são: carregar e explorar, limpar e padronizar, filtrar 2024, agregar o tráfego por cidade, unir com a economia, gráficos e exportação do CSV.
 4. O resultado é o arquivo `ladb_mobility_economy_2024_clean.csv`, igual ao deste repositório.
